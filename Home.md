@@ -30,19 +30,20 @@ Knowing the importance of reliability, I've ensured that the service layer under
 For user-friendly access, I integrated OpenAPI-UI. It's a dashboard showcasing all the service's features, making interactions even more intuitive.
 
 
-Future enhancements ---
+# Future Enhancements
 
+### Object Serialization
+- Convert objects to a storable format, ensuring **data persistence** across sessions.
 
-Logic for serializing the objects can be added in order to persist the information of pets.
+### Transition to a Relational Database
+- Move from in-memory to a **relational database** for more robust storage and improved performance.
 
-Can be enhanced with a Relational Database in order to have the pet stored in memory.
+### Expanded Endpoints & Pet Grouping
+- Introduce **additional endpoints** for categorizing pets, making data retrieval more organized and efficient.
 
-Can be enhanced more with more endpoints where we can create different groups of pets and allow a retrieval of the pets.
-
-
+### More Tests
 More tests could be added further for more robust development
-------------------------------------------------------------------------------
 
-
+#
 Please Read Readme.md for execution steps.
 
